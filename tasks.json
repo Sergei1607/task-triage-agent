@@ -2,31 +2,26 @@
   {
     "id": 1,
     "title": "Reply to recruiter email about interview scheduling",
-    "notes": "They asked for availability next week",
-    "priority": "high"
+    "notes": "They asked for availability next week"
   },
   {
     "id": 2,
     "title": "Fix the note-app search bug",
-    "notes": "Search misses notes with special characters",
-    "priority": "high"
+    "notes": "Search misses notes with special characters"
   },
   {
     "id": 3,
     "title": "Buy birthday gift for mom",
-    "notes": "Birthday is in 3 weeks",
-    "priority": "low"
+    "notes": "Birthday is in 3 weeks"
   },
   {
     "id": 4,
     "title": "Read Claude API tool-use docs",
-    "notes": "Needed for Phase 5 project",
-    "priority": "medium"
+    "notes": "Needed for Phase 5 project"
   },
   {
     "id": 5,
     "title": "Water the plants",
-    "notes": "",
-    "priority": "low"
+    "notes": ""
   }
 ]
